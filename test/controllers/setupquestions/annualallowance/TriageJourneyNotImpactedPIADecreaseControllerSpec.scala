@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package controllers
+package controllers.setupquestions.annualallowance
 
 import base.SpecBase
 import models.{LTAKickOutStatus, UserAnswers}
